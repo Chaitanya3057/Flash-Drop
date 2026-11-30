@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ng-include Example</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body>
+
+    <div ng-app="myApp">
+
+        <h2>Main Page</h2>
+
+        <div ng-include="'header.html'"></div>
+
+    </div>
+
+    <script>
+        var app = angular.module("myApp", []);
+    </script>
+
+</body>
+</html>

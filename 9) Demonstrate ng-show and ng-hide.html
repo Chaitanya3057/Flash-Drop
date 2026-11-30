@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body>
+
+    <div ng-app="myApp" ng-controller="MyController">
+
+        <button ng-click="show = !show">
+            Show / Hide
+        </button>
+
+        <p ng-show="show">This message is visible.</p>
+
+        <p ng-hide="show">This message is hidden.</p>
+
+    </div>
+
+    <script>
+        var app = angular.module("myApp", []);
+
+        app.controller("MyController", function($scope) {
+            $scope.show = true;
+        });
+    </script>
+
+</body>
+</html>
